@@ -1,0 +1,105 @@
+<!Doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learning</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="blackbox">
+      <nav>
+        <a href="#hobbies">MyHobby</a>
+        <a href="#booksIlike">FavBooks</a>
+        <a href="#Feedback">giveFeedback</a>
+        <button id="theme-btn">🌙 Dark Mode</button>
+      </nav>
+      <header>
+        <h1>Hello, world!</h1>
+        <h2>hello to my workspace!</h2>
+        <p class="learning_class">this is my first <span class="highlight">HTML</span> program. i'm learning how to create a website using <strong>html programming language</strong></p>
+      </header>
+      <main>
+        <section>
+          <p>the image i liked on the web-</p>
+          <img src="https://tse3.mm.bing.net/th/id/OIP.LEtCE7cClKFCOWoDkVlQpgHaLG?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="this is the photo of a family enjoying themselves">
+        </section>
+        <section id="hobbies">
+          <h2> things i like to do</h2>
+          <ul>
+            <li>drinking juices</li>
+            <li>coding various programs</li>
+            <li>playing various games</li>
+            <li>learning to code in html</li>
+          </ul>
+        </section>
+        <section>
+          <h2><em>open this link</em></h2> 
+          <!--   hii i am testing an invisible note in html!  -->
+          <p>
+            to learn <a href="https://www.wikipedia.org" target="_blank">Wikiii</a> 
+          </p>
+        </section>
+        <hr>
+        <section id="booksIlike">
+          <p class="modifying">These are the various genres and examples of books that I like to read in them-</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Horror</th>
+                <th>Mystery</th>
+                <th>Romantic</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Dracula</td>
+                <td>Five Find Outers</td>
+                <td>Percy Jackson</td>
+              </tr>
+              <tr>
+                <td>Frankenstein</td>
+                <td>Secret Seven</td>
+                <td>Love is here</td>
+              </tr>
+              <tr>
+                <td>Ruskin Bond</td>
+                <td>Harry Potter</td>
+                <td>Where are you</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section id="Feedback">
+          <h2>Feedback Form</h2>
+          <form id="feedbackform">
+            <label for="cust-name">Your name:</label>
+            <input type="text" id="cust-name" placeholder="Enter your name:" required>
+
+            <label for="cust-email">Your email:</label>
+            <input type="email" id="cust-email" placeholder="you@example.com" required>
+
+            <label for="cust-msg">Your Review:</label>
+            <textarea id="cust-msg" placeholder="Enter your review here...."></textarea>
+
+            <button type="submit">Submit Feedback!</button>
+          </form>
+          <div id="review-list"></div>
+        </section>
+        <section>
+          <button id="follow_btn">Follow Me</button>
+        </section>
+        <section>
+          <p id="quote-text">Loading quote...</p>
+          <button id="new-quote-btn">New Quote</button>
+        </section>
+      </main>
+      <footer >
+        <p>Created with love by Aaditya Mittal • 2026</p>
+        <p id="live-clock"></p> 
+      </footer>
+    </div>
+    <a href="#" class="top-button">↑ Top</a>
+  </body>
+</html>

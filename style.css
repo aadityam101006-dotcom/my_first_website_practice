@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+:root {
+  --main-color: lightgreen;
+}
+p {
+  color: #008000;
+  font-size: 15px;
+  font-style: italic;
+}
+ul {
+  color: purple;
+  font-weight: lighter;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+ul li {
+  padding: 12px;
+  text-align: center;
+  background-color: #008890;
+  color: white;
+  border-radius: 8px;
+}
+h1 {
+  font-style: oblique;
+  color: red;
+  font-size: 2.2rem;
+}
+h2 {
+  color: blue;
+}
+img {
+  display: block;
+  margin: 15px auto;
+  width: 100%;
+  max-width: 300px;
+  border: 4px solid aqua;
+  border-radius: 10px;
+}
+button {
+  background-color: blueviolet;
+  padding: 10px;
+  font-size: 12px;
+  border: none;
+  border-radius: 8px;
+  color: pink;
+  display: block;
+  transition: 1s;
+}
+body {
+  font-family:Arial, Helvetica, sans-serif;
+  background-color: var(--main-color);
+  background: linear-gradient(to bottom right , aliceblue, lavender);
+}
+button:hover {
+  background-color: yellowgreen;
+  cursor: pointer;
+}
+.learning_class {
+  color: blue;
+  background-color: lightgreen;
+}
+.blackbox {
+  background-color: lightyellow;
+  max-width: 500px;
+  width: 92%;
+  padding: 25px;
+  margin: 30px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+footer p {
+  color: gray;
+  font-style: normal;
+  text-align: center;
+}
+input, textarea {
+  font-family: inherit;
+  font-style: oblique;
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+section {
+  margin-bottom: 17px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 8px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+th {
+  background-color: green;
+  color: white;
+}
+.modifying {
+  color: blueviolet;
+}
+.highlight {
+  font-style: inherit;
+  color: red;
+}
+#follow_btn {
+  background-color: #007668;
+}
+#follow_btn:hover {
+  background-color: #003500;
+}
+input:focus, textarea:focus {
+  color: orangered;
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+  background-color: #002421;
+  border-radius: 15px;
+  padding: 5px;
+  position: sticky;
+  top: 10px;
+  z-index: 10;
+  align-items: center;
+}
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: aqua;
+}
+nav a:hover {
+  cursor: pointer;
+  color: yellow;
+}
+.top-button {
+  position: fixed;
+  text-decoration: none;
+  background-color: #ef00ef;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 8px;
+  border: 2px solid #002421;
+  padding: 15px;
+  color: whitesmoke;
+}
+@media (max-width: 600px) {
+  ul {
+    grid-template-columns: 1fr;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+#follow_btn.followed {
+  color: black;
+  background-color: gold;
+}
+.review-card {
+  background-color: white; 
+  border-left: 4px solid blueviolet; 
+  padding: 10px; 
+  margin-top: 10px; 
+  border-radius: 6px;
+}
+.blackbox.dark-mode {
+  background-color: lightcyan;
+  color: #f1f1f1;
+}
+.blackbox.dark-mode h2 {
+  color: lightskyblue;
+}
+.blackbox.dark-mode p {
+  color: black;
+}
+.blackbox.dark-mode td {
+  color: black;
+}
+.blackbox.dark-mode .review-card {
+  background-color: lightgreen;
+  color: #f1f1f1;
+}
+.delete-btn {
+  background-color: crimson; 
+  margin-top: 8px; 
+}
